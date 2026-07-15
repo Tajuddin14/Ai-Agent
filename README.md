@@ -6,8 +6,6 @@ Production-style Python project that demonstrates agentic workflows, tool usage,
 
 This system accepts a natural language user request, decomposes it into executable steps, routes those steps through specialized agents, calls mock tools that simulate external services, and produces both a structured execution trace and a user-facing final response.
 
-The project is intentionally interview-ready:
-
 - modular Python design
 - clear agent boundaries
 - observable execution logs
